@@ -1,0 +1,41 @@
+html,body{
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to top, #1c100b,#f1f0eb);
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+}
+div{
+    border:1px solid #1c100b;
+    height: 70%;
+    width: 40%;
+   padding: 30px;
+  background: linear-gradient(to top, #ffffff,#8291f3);
+  font-size: 20px;
+  border-radius: 20px;
+  box-shadow: 10px 10px 10px rgb(56, 55, 55);
+  transition: all ease-in-out 2s;
+ 
+}
+input{
+padding: 10px;
+width: 80%;
+}
+select{
+  padding: 10px;
+}
+button{
+    padding: 10px;
+    width: 100%;
+    background-color: green;
+    color: white;
+    font-weight: bold;
+}
+div:hover{
+    transform: translateY(-30px);
+   
+}

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Validation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="div">
+    <form>
+        <marquee behavior="" direction="left">
+             <h1>Form Submission!</h1>
+        </marquee>
+       
+        <label>Enter Name:-<span id="error1"></span>
+            <input type="text" name="username" id="username" placeholder="Enter Name">
+</label> <br><br>
+        <label> Enter Father Name:- <span id="error2"></span>
+            <input type="text" name="username1" id="username1" placeholder="Enter Father Name">
+        </label> <br><br>
+        <label> Enter Mother Name:- <span id="error3"></span>
+            <input type="text" name="username2" id="username2" placeholder="Enter Mother Name">
+        </label> <br><br>
+        <label> Enter Phone Number:- <span id="error4"></span>
+            <input type="number" name="Number" id="Number" placeholder=" Enter Phone Number">
+        </label> <br><br>
+        <label>Enter City Name:- <span id="error5"></span>
+        <select id="karachi"> 
+            <option value="">Select City</option>
+            <option value="Karachi">Karchi</option>
+            <option value="Lahore">Lahore</option>
+            <option value="Quetta">Quetta</option>
+            <option value="Islamabad">Islamabad</option>
+        </select>
+        </label>
+    </form>
+    <br>
+    <button type="submit" onclick="formSubmition()" >Submit</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
