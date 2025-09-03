@@ -9,11 +9,8 @@ html,body{
     align-items: center;
    
 }
-div{
+.div{
     border:1px solid #1c100b;
-    height: 70%;
-    width: 40%;
-   padding: 30px;
   background: linear-gradient(to top, #ffffff,#8291f3);
   font-size: 20px;
   border-radius: 20px;
@@ -21,21 +18,14 @@ div{
   transition: all ease-in-out 2s;
  
 }
-input{
-padding: 10px;
-width: 80%;
-}
-select{
-  padding: 10px;
-}
+
 button{
-    padding: 10px;
-    width: 100%;
-    background-color: green;
+   
+   
     color: white;
     font-weight: bold;
 }
-div:hover{
+.div:hover{
     transform: translateY(-30px);
    
 }
